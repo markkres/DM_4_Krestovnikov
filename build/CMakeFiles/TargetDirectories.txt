@@ -1,0 +1,3 @@
+/home/mark/DM_4_Krestovnikov/build/CMakeFiles/cnf.dir
+/home/mark/DM_4_Krestovnikov/build/CMakeFiles/edit_cache.dir
+/home/mark/DM_4_Krestovnikov/build/CMakeFiles/rebuild_cache.dir

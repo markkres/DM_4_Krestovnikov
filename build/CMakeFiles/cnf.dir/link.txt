@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/cnf.dir/link.d CMakeFiles/cnf.dir/6.4.cpp.o -o cnf
